@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Christian B
+-Profissão: Engenheiro SUBSEA
+-Cidade: Campos do Jordao - SP
+-O que faz nas horas vaga: Trilhas, escalada e ciclismo.
+-Feedback sobre o curso Qualidade de Software: Otimo
+-Feedback sobre a plataforma de estudo da EBAC: Otima
 
 Obrigado!!!
 
